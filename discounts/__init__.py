@@ -1,2 +1,4 @@
 from discounts.discount import Discount
 from discounts.no_discount import NoDiscount
+from discounts.coupon_decorator import CouponDecorator
+from discounts.percentage_coupon import PercentageCoupon
